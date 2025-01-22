@@ -16,6 +16,6 @@ Some Dark notes.
 * Synthesia
 * PFA
 * FL Studio
-* Domino MIDI Editor
+* [Domino MIDI Editor](https://github.com/prakashDiana/midi-files/wiki/Domino-Midi-Editor)
 * Ultralight Midi Player
 * [Kiva](https://github.com/prakashDiana/midi-files/wiki/Kiva)
