@@ -4,7 +4,7 @@ Black Midis origin is in Japan. The user uploaded some UN OWEN WAS HER in 2009 i
 
 Then Spread to Europe and US.
 
-### Large amount of notes
+## Large amount of notes
 
 Black Midi contain at least 20,000 notes.
 
