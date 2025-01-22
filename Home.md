@@ -9,3 +9,11 @@ Then Spread to Europe and US.
 Black Midi contain at least 20,000 notes.
 
 Some Dark notes.
+
+# Black MIDI programs
+* Synthesia
+* PFA
+* FL Studio
+* Domino MIDI Editor
+* Ultralight Midi Player
+* Kiva
